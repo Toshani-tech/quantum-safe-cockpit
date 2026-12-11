@@ -60,11 +60,11 @@ So I built one. I wanted to understand: How might a simulated flight system beha
 Browser (JavaScript)                     Backend (Python + C++)
 ┌─────────────────────────────┐         ┌────────────────────────┐
 │  main.js (Flight Loop)      │         │  app.py (HTTP Server)  │
-│  ├─ UI Rendering            │────────→│  └─ JSON telemetry      │
+│  ├─ UI Rendering            │────────→│  └─ JSON telemetry     │
 │  ├─ Physics Worker Thread   │         │                        │
 │  └─ Security State Manager  │         │  bridge.cpp + WASM     │
 │                             │         │  └─ C++ Analysis Engine│
-│  Rust/WASM                   │         │                        │
+│  Rust/WASM                  │         │                        │
 │  ├─ ML-KEM-768 Crypto       │         │  auditor-engine.cpp    │
 │  ├─ Atomic Telemetry Buffer │         │  └─ Telemetry Analysis │
 │  └─ Memory Bridge           │         └────────────────────────┘

@@ -48,7 +48,7 @@ Once both the Rust engine (step 2) and C++ backend (step 3) are built:
 
 2. Start the Python HTTP server:
    $ python app.py
-   
+   `
    You should see output like:
    >> Avionics Forensic Server: ONLINE (127.0.0.1:8000)
 
