@@ -62,7 +62,7 @@ Browser (JavaScript)                     Backend (Python + C++)
 │  main.js (Flight Loop)      │         │  app.py (HTTP Server)  │
 │  ├─ UI Rendering            │────────→│  └─ JSON telemetry     │
 │  ├─ Physics Worker Thread   │         │                        │
-│  └─ Security State Manager  │         │bridge.cpp(C API)      │
+│  └─ Security State Manager  │         │bridge.cpp(C API)       │
 │                             │         │  └─ C++ Analysis Engine│
 │  Rust/WASM                  │         │                        │
 │  ├─ ML-KEM-768 Demo         │         │  auditor-engine.cpp    │
