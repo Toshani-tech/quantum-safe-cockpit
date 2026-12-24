@@ -2,7 +2,7 @@
 
 **An educational, military-style jet flight simulation I built to explore post-quantum cryptography in a simulated avionics cybersecurity scenario.**
 
-[Watch Video Demo](./assets/demo.mp4)
+[Watch Video Demo](./assets/demo.mp4) (download the video to watch)
 ---
 
 ## 🎯 What Is This?
